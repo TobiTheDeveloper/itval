@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Intro Screen -->
+    <div id="intro-screen" class="screen active">
+        <div class="content">
+            <h1 class="fade-in">I made this just for you ❤️</h1>
+            <button id="intro-continue" class="btn-primary">Continue</button>
+        </div>
+    </div>
+
+    <!-- Letter Screen -->
+    <div id="letter-screen" class="screen">
+        <div class="content">
+            <div id="letter-text" class="letter-container"></div>
+            <button id="letter-continue" class="btn-primary" style="display: none;">Continue</button>
+            <div id="sparkles-container" class="sparkles-container"></div>
+        </div>
+    </div>
+
+    <!-- Memories Screen -->
+    <div id="memories-screen" class="screen">
+        <div class="content">
+            <h2 class="screen-title">Our Journey Together</h2>
+            <div id="memories-text" class="memories-container"></div>
+            <button id="memories-continue" class="btn-primary" style="display: none;">Continue</button>
+            <div id="memories-hearts" class="memories-hearts"></div>
+        </div>
+    </div>
+
+    <!-- Reasons Screen -->
+    <div id="reasons-screen" class="screen">
+        <div class="content">
+            <h2 class="screen-title">Why You Mean Everything</h2>
+            <div id="reasons-text" class="reasons-container"></div>
+            <button id="reasons-continue" class="btn-primary" style="display: none;">Continue</button>
+        </div>
+    </div>
+
+    <!-- Anticipation Screen -->
+    <div id="anticipation-screen" class="screen">
+        <div class="content">
+            <h2 class="screen-title anticipation-text">There's something I want to ask you...</h2>
+            <div class="loading-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <button id="anticipation-continue" class="btn-primary" style="display: none;">Ready?</button>
+        </div>
+    </div>
+
+    <!-- Question Screen -->
+    <div id="question-screen" class="screen">
+        <div class="content">
+            <h2 class="question-text">Will you be my Valentine?</h2>
+            <div class="button-group">
+                <button id="yes-btn" class="btn-yes">YES ❤️</button>
+                <button id="no-btn" class="btn-no">NO</button>
+            </div>
+            <p class="hint-text">(Try clicking around! 🎈)</p>
+        </div>
+    </div>
+
+    <!-- YES Outcome Screen -->
+    <div id="yes-screen" class="screen">
+        <div class="content">
+            <div id="hearts-container"></div>
+            <div class="certificate">
+                <div class="certificate-header">
+                    <h3>Valentine Certificate</h3>
+                    <div class="certificate-decoration">💕 ✨ 💕</div>
+                </div>
+                <div class="certificate-body">
+                    <p class="certificate-name">Mi Vida</p>
+                    <p class="certificate-text">Has my heart today and always</p>
+                    <p class="certificate-date" id="certificate-date"></p>
+                    <div class="certificate-signature">With all my love, forever ❤️</div>
+                </div>
+                <div class="certificate-footer">
+                    <button id="audio-toggle" class="btn-audio">
+                        <span id="audio-icon">🎵</span>
+                        <span id="audio-text">Play Our Song</span>
+                    </button>
+                </div>
+            </div>
+            <div id="confetti-container"></div>
+        </div>
+        <audio id="background-audio" preload="auto">
+            <source src="Ed Sheeran - Perfect (Official Music Video).mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
